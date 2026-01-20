@@ -1,0 +1,6 @@
+@PrD_Selection.API_HostAddress = http://localhost:5278
+
+GET {{PrD_Selection.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
